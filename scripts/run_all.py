@@ -14,6 +14,7 @@ import balance_metrics
 import clean_cbt
 import counterfactual_playoffs
 import simulate
+import simulate_split
 import simulation_figures
 
 
@@ -50,6 +51,9 @@ def main():
 
     print("\n########## STEP 9: COUNTERFACTUAL PLAYOFFS ##########")
     counterfactual_playoffs.main()
+
+    print("\n########## STEP 10: HITTER/PITCHER ROBUSTNESS ##########")
+    simulate_split.main()
 
     print("\nDone.")
 
