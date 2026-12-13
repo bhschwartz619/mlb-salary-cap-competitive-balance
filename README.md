@@ -162,7 +162,7 @@ This runs every step in order — cleaning, payroll cleaning, CBT payroll, merge
 
 ## Paper
 
-The full paper is in [`paper/`](paper/). It was prepared for the MIT Sloan Sports Analytics Conference.
+The full paper is in [`paper/`](paper/).
 
 ## Authors
 
