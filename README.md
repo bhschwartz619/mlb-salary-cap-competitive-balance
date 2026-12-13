@@ -91,7 +91,7 @@ Two payroll measures are used, for different jobs:
 ## Repository structure
 
 ```
-├── paper/                            The paper
+├── paper-and-presentation/           The paper and the slide presentation
 ├── data/
 │   ├── raw/                          Source files as downloaded (never edited)
 │   │   ├── salary/2015 … 2026/       Cot's Baseball Contracts payroll sheets, one per team-season
@@ -103,6 +103,7 @@ Two payroll measures are used, for different jobs:
 │       ├── standings/                Cleaned standings, one file per season
 │       ├── war/                      Cleaned WAR, one file per season
 │       └── merged_war_standings.csv  WAR, standings, and payroll for every team-season
+├── requirements.txt                  Python dependencies
 ├── results/                          Regression output, balance metrics, and simulation results
 ├── figures/                          Figures (PNG and PDF) and their captions
 ├── tables/                           Tables (CSV)
@@ -146,10 +147,10 @@ Everything in `data/processed/`, `results/`, `figures/`, and `tables/` is genera
 
 ## Reproducing the analysis
 
-Requires Python 3.10 or later and these packages:
+Requires Python 3.10 or later:
 
 ```
-pip install pandas numpy statsmodels matplotlib seaborn
+pip install -r requirements.txt
 ```
 
 Then, from the `scripts/` folder:
@@ -160,9 +161,15 @@ python run_all.py
 
 This runs every step in order — cleaning, payroll cleaning, CBT payroll, merge, analysis, salary analysis, figures and tables, competitive balance, simulation, simulation figures, counterfactual playoffs, and the hitter/pitcher robustness check — and rebuilds everything in `data/processed/`, `results/`, `figures/`, and `tables/` from the raw data. A full run takes about a minute. Individual steps can be run on their own (for example, `python simulation_figures.py`) once the earlier steps have been run.
 
-## Paper
+## Paper and Presentation
 
-The full paper is in [`paper/`](paper/).
+The full paper and the slide presentation that accompanies it are in
+[`paper-and-presentation/`](paper-and-presentation/).
+
+| File | Contents |
+|---|---|
+| `The_Price_of_Parity.docx` | The paper, with appendices |
+| `The_Price_of_Parity.pptx` | A 25-slide presentation of the question, method, results and implications |
 
 ## Authors
 
