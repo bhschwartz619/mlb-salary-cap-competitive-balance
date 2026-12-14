@@ -169,7 +169,9 @@ The full paper and the slide presentation that accompanies it are in
 | File | Contents |
 |---|---|
 | `The_Price_of_Parity.docx` | The paper, with appendices |
-| `The_Price_of_Parity.pptx` | A 25-slide presentation of the question, method, results and implications |
+| `The_Price_of_Parity.pdf` | The paper as a PDF |
+| `The_Price_of_Parity_Presentation.pptx` | A 25-slide presentation of the question, method, results and implications |
+| `The_Price_of_Parity_Presentation.pdf` | The presentation as a PDF |
 
 ## Authors
 
